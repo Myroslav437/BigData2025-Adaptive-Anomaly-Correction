@@ -1,0 +1,81 @@
+FEDERATED LEARNING - SUMMARY REPORT
+==================================================
+
+Client: client1
+  Used data files:
+    Round 1: 03_01_2025.csv
+    Round 2: 06_11_2024.csv
+    Round 3: 07_02_2025.csv
+    Round 4: 09_01_2025.csv
+    Round 5: 03_01_2025.csv
+    Round 6: 06_11_2024.csv
+    Round 7: 07_02_2025.csv
+    Round 8: 09_01_2025.csv
+    Round 9: 03_01_2025.csv
+    Round 10: 06_11_2024.csv
+  Final metrics:
+    MAE: 40.3041
+    MAPE: 0.09%
+    RMSE: 60.0990
+    R2: 0.9698
+    Epsilon: 0.0500
+  Final method weights:
+    shesd: 0.1604
+    lof: 0.1773
+    iqr: 0.1792
+    zscore: 0.1466
+    isolation_forest: 0.1606
+    rolling_mean: 0.1758
+
+Client: client2
+  Used data files:
+    Round 1: 10_12_2024.csv
+    Round 2: 14_01_2025.csv
+    Round 3: 14_11_2024.csv
+    Round 4: 19_11_2024.csv
+    Round 5: 10_12_2024.csv
+    Round 6: 14_01_2025.csv
+    Round 7: 14_11_2024.csv
+    Round 8: 19_11_2024.csv
+    Round 9: 10_12_2024.csv
+    Round 10: 14_01_2025.csv
+  Final metrics:
+    MAE: 41.0957
+    MAPE: 0.11%
+    RMSE: 62.1964
+    R2: 0.9994
+    Epsilon: 0.0933
+  Final method weights:
+    shesd: 0.1185
+    lof: 0.1570
+    iqr: 0.1526
+    zscore: 0.1824
+    isolation_forest: 0.1922
+    rolling_mean: 0.1972
+
+Client: client3
+  Used data files:
+    Round 1: 19_12_2024.csv
+    Round 2: 20_11_2024.csv
+    Round 3: 22_03_2025.csv
+    Round 4: 28_11_2024.csv
+    Round 5: 19_12_2024.csv
+    Round 6: 20_11_2024.csv
+    Round 7: 22_03_2025.csv
+    Round 8: 28_11_2024.csv
+    Round 9: 19_12_2024.csv
+    Round 10: 20_11_2024.csv
+  Final metrics:
+    MAE: 21.4206
+    MAPE: 0.05%
+    RMSE: 34.7427
+    R2: 0.9149
+    Epsilon: 0.0542
+  Final method weights:
+    shesd: 0.1789
+    lof: 0.1461
+    iqr: 0.1960
+    zscore: 0.2188
+    isolation_forest: 0.2229
+    rolling_mean: 0.0373
+

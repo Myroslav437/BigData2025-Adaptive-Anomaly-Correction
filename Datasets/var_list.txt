@@ -1,0 +1,37 @@
+FH.6000.[NNS] - Natural Navigation Signals.X-coordinate
+FH.6000.[NNS] - Natural Navigation Signals.Y-coordinate
+FH.6000.[ENS] - Energy Signals.Battery cell voltage
+FH.6000.[ENS] - Energy Signals.Battery value
+FH.6000.[ENS] - Energy Signals.Total energy consumption
+FH.6000.[ENS] - Energy Signals.Momentary power consumption
+FH.6000.[ENS] - Energy Signals.Momentary energy consumption
+FH.6000.[ENS] - Energy Signals.Momentary current consuption
+FH.6000.[CRENS] - Collaborative Robot Energy Signals.CR Battery cell voltage
+FH.6000.[TS] TIME STAMP.Time stamp
+FH.6000.[CRENS] - Collaborative Robot Energy Signals.CR Battery value
+FH.6000.[CRENS] - Collaborative Robot Energy Signals.CR Cumulative energy consumption
+FH.6000.[CRENS] - Collaborative Robot Energy Signals.CR Momentary current consuption
+FH.6000.[CRENS] - Collaborative Robot Energy Signals.CR Momentary energy consumption
+FH.6000.[CRENS] - Collaborative Robot Energy Signals.CR Momentary power consumption
+FH.6000.[IS] - Inclination Signals.X inclination
+FH.6000.[IS] - Inclination Signals.Y inclination
+FH.6000.[NNS] - Natural Navigation Signals.Current segment
+FH.6000.[NNS] - Natural Navigation Signals.Error status
+FH.6000.[NNS] - Natural Navigation Signals.Going to ID
+FH.6000.[NNS] - Natural Navigation Signals.Heading
+FH.6000.[NNS] - Natural Navigation Signals.Level
+FH.6000.[NNS] - Natural Navigation Signals.Natural Navigation state
+FH.6000.[NNS] - Natural Navigation Signals.Natural Navigation status
+FH.6000.[NNS] - Natural Navigation Signals.On route status
+FH.6000.[NNS] - Natural Navigation Signals.Position confidence
+FH.6000.[NNS] - Natural Navigation Signals.Position initialize status
+FH.6000.[NNS] - Natural Navigation Signals.Speed
+FH.6000.[NNS] - Natural Navigation Signals.Target reached
+FH.6000.[ODS] - Odometry Signals.Cumulative distance left
+FH.6000.[ODS] - Odometry Signals.Cumulative distance right
+FH.6000.[ODS] - Odometry Signals.Momentary frequency of left encoder pulses
+FH.6000.[ODS] - Odometry Signals.Momentary frequency of right encoder pulses
+FH.6000.[WS] WEIGHT STATUSES.Weight statuses - front left strain gauge weight
+FH.6000.[WS] WEIGHT STATUSES.Weight statuses - front right strain gauge weight
+FH.6000.[WS] WEIGHT STATUSES.Weight statuses - rear left strain gauge weight
+FH.6000.[WS] WEIGHT STATUSES.Weight statuses - rear right strain gauge weight

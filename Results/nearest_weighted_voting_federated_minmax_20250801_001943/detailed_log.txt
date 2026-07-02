@@ -1,0 +1,575 @@
+2025-08-01 00:19:45,315 | INFO | Logging locally to /content/fl_logs/detailed_log.txt
+2025-08-01 00:19:45,324 | INFO | Will sync to Drive at /content/drive/MyDrive/FL/Results/weighted_voting_federated_minmax_20250801_001943/detailed_log.txt
+2025-08-01 00:19:45,705 | INFO | ==================================================
+2025-08-01 00:19:45,706 | INFO | FEDERATED LEARNING WITH PRIVACY-PRESERVING SCALING
+2025-08-01 00:19:45,707 | INFO | ==================================================
+2025-08-01 00:19:45,707 | INFO | Configuration: 10 rounds, 3 clients
+2025-08-01 00:19:45,711 | INFO | Anomaly detection methods: ['shesd', 'lof', 'iqr', 'zscore', 'isolation_forest', 'rolling_mean']
+2025-08-01 00:19:45,714 | INFO | Scaling method: federated_minmax
+2025-08-01 00:19:45,716 | INFO | Weight update method: adaptive
+2025-08-01 00:19:45,717 | INFO | Using normalized model: False
+2025-08-01 00:19:45,717 | INFO | Data path: /content/drive/MyDrive/FL/Datasets
+2025-08-01 00:19:45,722 | INFO | Found 14 data files
+2025-08-01 00:19:45,723 | INFO |   [1] 03_01_2025.csv
+2025-08-01 00:19:45,724 | INFO |   [2] 06_11_2024.csv
+2025-08-01 00:19:45,725 | INFO |   [3] 07_02_2025.csv
+2025-08-01 00:19:45,725 | INFO |   [4] 09_01_2025.csv
+2025-08-01 00:19:45,726 | INFO |   [5] 10_12_2024.csv
+2025-08-01 00:19:45,727 | INFO |   [6] 14_01_2025.csv
+2025-08-01 00:19:45,729 | INFO |   [7] 14_11_2024.csv
+2025-08-01 00:19:45,730 | INFO |   [8] 19_11_2024.csv
+2025-08-01 00:19:45,730 | INFO |   [9] 19_12_2024.csv
+2025-08-01 00:19:45,732 | INFO |   [10] 20_11_2024.csv
+2025-08-01 00:19:45,733 | INFO |   [11] 22_03_2025.csv
+2025-08-01 00:19:45,734 | INFO |   [12] 28_11_2024.csv
+2025-08-01 00:19:45,737 | INFO |   [13] 30_01_2025.csv
+2025-08-01 00:19:45,737 | INFO |   [14] 31_01_2025.csv
+2025-08-01 00:19:45,739 | INFO | 
+Data allocation:
+2025-08-01 00:19:45,740 | INFO | 
+client1:
+2025-08-01 00:19:45,743 | INFO |   Round 1: 03_01_2025.csv
+2025-08-01 00:19:45,745 | INFO |   Round 2: 06_11_2024.csv
+2025-08-01 00:19:45,747 | INFO |   Round 3: 07_02_2025.csv
+2025-08-01 00:19:45,767 | INFO |   Round 4: 09_01_2025.csv
+2025-08-01 00:19:45,771 | INFO |   Round 5: 03_01_2025.csv
+2025-08-01 00:19:45,778 | INFO |   Round 6: 06_11_2024.csv
+2025-08-01 00:19:45,784 | INFO |   Round 7: 07_02_2025.csv
+2025-08-01 00:19:45,798 | INFO |   Round 8: 09_01_2025.csv
+2025-08-01 00:19:45,803 | INFO |   Round 9: 03_01_2025.csv
+2025-08-01 00:19:45,807 | INFO |   Round 10: 06_11_2024.csv
+2025-08-01 00:19:45,814 | INFO | 
+client2:
+2025-08-01 00:19:45,816 | INFO |   Round 1: 10_12_2024.csv
+2025-08-01 00:19:45,817 | INFO |   Round 2: 14_01_2025.csv
+2025-08-01 00:19:45,817 | INFO |   Round 3: 14_11_2024.csv
+2025-08-01 00:19:45,827 | INFO |   Round 4: 19_11_2024.csv
+2025-08-01 00:19:45,828 | INFO |   Round 5: 10_12_2024.csv
+2025-08-01 00:19:45,834 | INFO |   Round 6: 14_01_2025.csv
+2025-08-01 00:19:45,835 | INFO |   Round 7: 14_11_2024.csv
+2025-08-01 00:19:45,835 | INFO |   Round 8: 19_11_2024.csv
+2025-08-01 00:19:45,839 | INFO |   Round 9: 10_12_2024.csv
+2025-08-01 00:19:45,840 | INFO |   Round 10: 14_01_2025.csv
+2025-08-01 00:19:45,840 | INFO | 
+client3:
+2025-08-01 00:19:45,841 | INFO |   Round 1: 19_12_2024.csv
+2025-08-01 00:19:45,841 | INFO |   Round 2: 20_11_2024.csv
+2025-08-01 00:19:45,842 | INFO |   Round 3: 22_03_2025.csv
+2025-08-01 00:19:45,851 | INFO |   Round 4: 28_11_2024.csv
+2025-08-01 00:19:45,853 | INFO |   Round 5: 19_12_2024.csv
+2025-08-01 00:19:45,854 | INFO |   Round 6: 20_11_2024.csv
+2025-08-01 00:19:45,856 | INFO |   Round 7: 22_03_2025.csv
+2025-08-01 00:19:45,857 | INFO |   Round 8: 28_11_2024.csv
+2025-08-01 00:19:45,859 | INFO |   Round 9: 19_12_2024.csv
+2025-08-01 00:19:45,862 | INFO |   Round 10: 20_11_2024.csv
+2025-08-01 00:19:45,862 | INFO | Computing federated_minmax scaler in federated manner...
+2025-08-01 00:19:53,858 | INFO |   Global MinMax range: [30400.0000, 49958.0000]
+2025-08-01 00:19:53,859 | INFO | Federated federated_minmax scaler built without access to raw data.
+2025-08-01 00:19:53,920 | INFO | Global hold-out set: X=(30772, 20, 1), y=(30772, 1)
+2025-08-01 00:19:54,046 | INFO | Created global model
+2025-08-01 00:19:54,048 | INFO | 
+==================================================
+2025-08-01 00:19:54,049 | INFO | ROUND 1/10
+2025-08-01 00:19:54,050 | INFO | ==================================================
+2025-08-01 00:19:54,051 | INFO | 
+Processing client: client1
+2025-08-01 00:19:54,053 | INFO |   Using file: 03_01_2025.csv
+2025-08-01 00:19:54,054 | INFO |   Round data: train=20554, test=5139
+2025-08-01 00:20:39,264 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:23:38,490 | INFO |   Updated weights (adaptive):
+2025-08-01 00:23:38,492 | INFO |     shesd: 0.2017
+2025-08-01 00:23:38,493 | INFO |     lof: 0.1565
+2025-08-01 00:23:38,493 | INFO |     iqr: 0.1613
+2025-08-01 00:23:38,494 | INFO |     zscore: 0.1144
+2025-08-01 00:23:38,495 | INFO |     isolation_forest: 0.1154
+2025-08-01 00:23:38,495 | INFO |     rolling_mean: 0.2507
+2025-08-01 00:23:46,505 | INFO |   Metrics: MAE=92.7658, MAPE=0.25%, RMSE=140.1912, R2=0.9970
+2025-08-01 00:23:46,505 | INFO |   Anomalies: ε=0.0795
+2025-08-01 00:23:50,274 | INFO | 
+Processing client: client2
+2025-08-01 00:23:50,285 | INFO |   Using file: 10_12_2024.csv
+2025-08-01 00:23:50,292 | INFO |   Round data: train=7333, test=1834
+2025-08-01 00:24:04,341 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:25:23,608 | INFO |   Updated weights (adaptive):
+2025-08-01 00:25:23,610 | INFO |     shesd: 0.0649
+2025-08-01 00:25:23,611 | INFO |     lof: 0.2748
+2025-08-01 00:25:23,612 | INFO |     iqr: 0.0927
+2025-08-01 00:25:23,613 | INFO |     zscore: 0.2527
+2025-08-01 00:25:23,614 | INFO |     isolation_forest: 0.1813
+2025-08-01 00:25:23,616 | INFO |     rolling_mean: 0.1336
+2025-08-01 00:25:25,642 | INFO |   Metrics: MAE=93.3804, MAPE=0.21%, RMSE=101.1131, R2=0.6055
+2025-08-01 00:25:25,643 | INFO |   Anomalies: ε=0.0775
+2025-08-01 00:25:26,838 | INFO | 
+Processing client: client3
+2025-08-01 00:25:26,839 | INFO |   Using file: 19_12_2024.csv
+2025-08-01 00:25:26,841 | INFO |   Round data: train=10432, test=2608
+2025-08-01 00:25:49,220 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:27:33,991 | INFO |   Updated weights (adaptive):
+2025-08-01 00:27:33,992 | INFO |     shesd: 0.1575
+2025-08-01 00:27:33,994 | INFO |     lof: 0.1409
+2025-08-01 00:27:33,995 | INFO |     iqr: 0.1734
+2025-08-01 00:27:33,996 | INFO |     zscore: 0.1351
+2025-08-01 00:27:33,997 | INFO |     isolation_forest: 0.1657
+2025-08-01 00:27:33,998 | INFO |     rolling_mean: 0.2273
+2025-08-01 00:27:37,500 | INFO |   Metrics: MAE=62.8705, MAPE=0.14%, RMSE=76.9664, R2=0.9597
+2025-08-01 00:27:37,501 | INFO |   Anomalies: ε=0.0767
+2025-08-01 00:27:38,905 | INFO | 
+Federated aggregation of 3 models...
+2025-08-01 00:27:38,938 | INFO | Performed federated model averaging (weighted).
+2025-08-01 00:27:44,105 | INFO | [GLOBAL EVAL] MAE=117.2353, MAPE=0.31%, RMSE=337.7028, R2=0.9902
+2025-08-01 00:27:44,130 | INFO | 
+==================================================
+2025-08-01 00:27:44,131 | INFO | ROUND 2/10
+2025-08-01 00:27:44,132 | INFO | ==================================================
+2025-08-01 00:27:44,133 | INFO | 
+Processing client: client1
+2025-08-01 00:27:44,134 | INFO |   Using file: 06_11_2024.csv
+2025-08-01 00:27:44,135 | INFO |   Round data: train=3998, test=1000
+2025-08-01 00:27:54,703 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:28:47,460 | INFO |   Updated weights (adaptive):
+2025-08-01 00:28:47,461 | INFO |     shesd: 0.1738
+2025-08-01 00:28:47,462 | INFO |     lof: 0.1194
+2025-08-01 00:28:47,463 | INFO |     iqr: 0.1849
+2025-08-01 00:28:47,464 | INFO |     zscore: 0.1706
+2025-08-01 00:28:47,465 | INFO |     isolation_forest: 0.1507
+2025-08-01 00:28:47,466 | INFO |     rolling_mean: 0.2006
+2025-08-01 00:28:48,523 | INFO |   Metrics: MAE=48.2676, MAPE=0.11%, RMSE=71.0440, R2=0.9590
+2025-08-01 00:28:48,524 | INFO |   Anomalies: ε=0.0750
+2025-08-01 00:28:49,522 | INFO | 
+Processing client: client2
+2025-08-01 00:28:49,523 | INFO |   Using file: 14_01_2025.csv
+2025-08-01 00:28:49,525 | INFO |   Round data: train=15785, test=3947
+2025-08-01 00:29:21,019 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:31:55,248 | INFO |   Updated weights (adaptive):
+2025-08-01 00:31:55,253 | INFO |     shesd: 0.2035
+2025-08-01 00:31:55,255 | INFO |     lof: 0.1649
+2025-08-01 00:31:55,259 | INFO |     iqr: 0.1901
+2025-08-01 00:31:55,262 | INFO |     zscore: 0.1309
+2025-08-01 00:31:55,264 | INFO |     isolation_forest: 0.2001
+2025-08-01 00:31:55,266 | INFO |     rolling_mean: 0.1105
+2025-08-01 00:32:01,450 | INFO |   Metrics: MAE=199.7777, MAPE=0.55%, RMSE=258.9606, R2=0.9903
+2025-08-01 00:32:01,454 | INFO |   Anomalies: ε=0.0539
+2025-08-01 00:32:03,363 | INFO | 
+Processing client: client3
+2025-08-01 00:32:03,364 | INFO |   Using file: 20_11_2024.csv
+2025-08-01 00:32:03,368 | INFO |   Round data: train=4354, test=1089
+2025-08-01 00:32:15,326 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:33:11,699 | INFO |   Updated weights (adaptive):
+2025-08-01 00:33:11,700 | INFO |     shesd: 0.0100
+2025-08-01 00:33:11,701 | INFO |     lof: 0.1555
+2025-08-01 00:33:11,702 | INFO |     iqr: 0.3240
+2025-08-01 00:33:11,703 | INFO |     zscore: 0.2831
+2025-08-01 00:33:11,703 | INFO |     isolation_forest: 0.2139
+2025-08-01 00:33:11,704 | INFO |     rolling_mean: 0.0135
+2025-08-01 00:33:12,973 | INFO |   Metrics: MAE=26.3676, MAPE=0.06%, RMSE=40.6520, R2=0.8833
+2025-08-01 00:33:12,974 | INFO |   Anomalies: ε=0.0510
+2025-08-01 00:33:15,062 | INFO | 
+Federated aggregation of 3 models...
+2025-08-01 00:33:15,100 | INFO | Performed federated model averaging (weighted).
+2025-08-01 00:33:25,408 | INFO | [GLOBAL EVAL] MAE=143.6051, MAPE=0.38%, RMSE=331.2579, R2=0.9905
+2025-08-01 00:33:25,431 | INFO | 
+==================================================
+2025-08-01 00:33:25,435 | INFO | ROUND 3/10
+2025-08-01 00:33:25,438 | INFO | ==================================================
+2025-08-01 00:33:25,442 | INFO | 
+Processing client: client1
+2025-08-01 00:33:25,445 | INFO |   Using file: 07_02_2025.csv
+2025-08-01 00:33:25,449 | INFO |   Round data: train=16943, test=4236
+2025-08-01 00:33:58,788 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:36:55,348 | INFO |   Updated weights (adaptive):
+2025-08-01 00:36:55,350 | INFO |     shesd: 0.1589
+2025-08-01 00:36:55,351 | INFO |     lof: 0.0888
+2025-08-01 00:36:55,352 | INFO |     iqr: 0.1821
+2025-08-01 00:36:55,354 | INFO |     zscore: 0.2263
+2025-08-01 00:36:55,355 | INFO |     isolation_forest: 0.2266
+2025-08-01 00:36:55,356 | INFO |     rolling_mean: 0.1173
+2025-08-01 00:37:02,259 | INFO |   Metrics: MAE=124.3419, MAPE=0.34%, RMSE=174.6104, R2=0.9955
+2025-08-01 00:37:02,260 | INFO |   Anomalies: ε=0.0508
+2025-08-01 00:37:04,336 | INFO | 
+Processing client: client2
+2025-08-01 00:37:04,337 | INFO |   Using file: 14_11_2024.csv
+2025-08-01 00:37:04,338 | INFO |   Round data: train=1574, test=394
+2025-08-01 00:37:09,957 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:37:43,413 | INFO |   Updated weights (adaptive):
+2025-08-01 00:37:43,414 | INFO |     shesd: 0.2645
+2025-08-01 00:37:43,415 | INFO |     lof: 0.0713
+2025-08-01 00:37:43,416 | INFO |     iqr: 0.2149
+2025-08-01 00:37:43,417 | INFO |     zscore: 0.1528
+2025-08-01 00:37:43,418 | INFO |     isolation_forest: 0.1243
+2025-08-01 00:37:43,418 | INFO |     rolling_mean: 0.1722
+2025-08-01 00:37:43,979 | INFO |   Metrics: MAE=38.4896, MAPE=0.09%, RMSE=50.9106, R2=0.9089
+2025-08-01 00:37:43,980 | INFO |   Anomalies: ε=0.0515
+2025-08-01 00:37:44,614 | INFO | 
+Processing client: client3
+2025-08-01 00:37:44,617 | INFO |   Using file: 22_03_2025.csv
+2025-08-01 00:37:44,619 | INFO |   Round data: train=5456, test=1364
+2025-08-01 00:37:57,039 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:38:58,818 | INFO |   Updated weights (adaptive):
+2025-08-01 00:38:58,819 | INFO |     shesd: 0.1452
+2025-08-01 00:38:58,820 | INFO |     lof: 0.1500
+2025-08-01 00:38:58,822 | INFO |     iqr: 0.1438
+2025-08-01 00:38:58,823 | INFO |     zscore: 0.1555
+2025-08-01 00:38:58,824 | INFO |     isolation_forest: 0.0820
+2025-08-01 00:38:58,825 | INFO |     rolling_mean: 0.3235
+2025-08-01 00:39:00,705 | INFO |   Metrics: MAE=50.0971, MAPE=0.11%, RMSE=66.3944, R2=0.8196
+2025-08-01 00:39:00,709 | INFO |   Anomalies: ε=0.0500
+2025-08-01 00:39:02,149 | INFO | 
+Federated aggregation of 3 models...
+2025-08-01 00:39:02,203 | INFO | Performed federated model averaging (weighted).
+2025-08-01 00:39:06,733 | INFO | [GLOBAL EVAL] MAE=100.1103, MAPE=0.27%, RMSE=291.8058, R2=0.9927
+2025-08-01 00:39:06,756 | INFO | 
+==================================================
+2025-08-01 00:39:06,757 | INFO | ROUND 4/10
+2025-08-01 00:39:06,758 | INFO | ==================================================
+2025-08-01 00:39:06,759 | INFO | 
+Processing client: client1
+2025-08-01 00:39:06,761 | INFO |   Using file: 09_01_2025.csv
+2025-08-01 00:39:06,763 | INFO |   Round data: train=20100, test=5026
+2025-08-01 00:39:46,501 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:42:48,722 | INFO |   Updated weights (adaptive):
+2025-08-01 00:42:48,726 | INFO |     shesd: 0.1812
+2025-08-01 00:42:48,729 | INFO |     lof: 0.0751
+2025-08-01 00:42:48,731 | INFO |     iqr: 0.2029
+2025-08-01 00:42:48,733 | INFO |     zscore: 0.2112
+2025-08-01 00:42:48,735 | INFO |     isolation_forest: 0.1633
+2025-08-01 00:42:48,737 | INFO |     rolling_mean: 0.1662
+2025-08-01 00:42:56,369 | INFO |   Metrics: MAE=122.8116, MAPE=0.33%, RMSE=165.6131, R2=0.9957
+2025-08-01 00:42:56,370 | INFO |   Anomalies: ε=0.0764
+2025-08-01 00:42:58,676 | INFO | 
+Processing client: client2
+2025-08-01 00:42:58,678 | INFO |   Using file: 19_11_2024.csv
+2025-08-01 00:42:58,679 | INFO |   Round data: train=7368, test=1842
+2025-08-01 00:43:15,802 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:44:28,438 | INFO |   Updated weights (adaptive):
+2025-08-01 00:44:28,439 | INFO |     shesd: 0.3607
+2025-08-01 00:44:28,440 | INFO |     lof: 0.0374
+2025-08-01 00:44:28,441 | INFO |     iqr: 0.0783
+2025-08-01 00:44:28,442 | INFO |     zscore: 0.0307
+2025-08-01 00:44:28,443 | INFO |     isolation_forest: 0.2735
+2025-08-01 00:44:28,443 | INFO |     rolling_mean: 0.2194
+2025-08-01 00:44:30,536 | INFO |   Metrics: MAE=12.9555, MAPE=0.03%, RMSE=19.3078, R2=0.9918
+2025-08-01 00:44:30,537 | INFO |   Anomalies: ε=0.0527
+2025-08-01 00:44:31,754 | INFO | 
+Processing client: client3
+2025-08-01 00:44:31,755 | INFO |   Using file: 28_11_2024.csv
+2025-08-01 00:44:31,758 | INFO |   Round data: train=9250, test=2313
+2025-08-01 00:44:51,702 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:46:27,601 | INFO |   Updated weights (adaptive):
+2025-08-01 00:46:27,602 | INFO |     shesd: 0.1575
+2025-08-01 00:46:27,604 | INFO |     lof: 0.2039
+2025-08-01 00:46:27,605 | INFO |     iqr: 0.1457
+2025-08-01 00:46:27,607 | INFO |     zscore: 0.0750
+2025-08-01 00:46:27,607 | INFO |     isolation_forest: 0.3339
+2025-08-01 00:46:27,609 | INFO |     rolling_mean: 0.0840
+2025-08-01 00:46:31,032 | INFO |   Metrics: MAE=24.3781, MAPE=0.05%, RMSE=39.7978, R2=0.9779
+2025-08-01 00:46:31,034 | INFO |   Anomalies: ε=0.0504
+2025-08-01 00:46:32,988 | INFO | 
+Federated aggregation of 3 models...
+2025-08-01 00:46:33,023 | INFO | Performed federated model averaging (weighted).
+2025-08-01 00:46:38,190 | INFO | [GLOBAL EVAL] MAE=103.8529, MAPE=0.27%, RMSE=250.7878, R2=0.9946
+2025-08-01 00:46:38,220 | INFO | 
+==================================================
+2025-08-01 00:46:38,221 | INFO | ROUND 5/10
+2025-08-01 00:46:38,223 | INFO | ==================================================
+2025-08-01 00:46:38,224 | INFO | 
+Processing client: client1
+2025-08-01 00:46:38,226 | INFO |   Using file: 03_01_2025.csv
+2025-08-01 00:46:38,227 | INFO |   Round data: train=20554, test=5139
+2025-08-01 00:47:20,257 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:50:27,979 | INFO |   Updated weights (adaptive):
+2025-08-01 00:50:27,980 | INFO |     shesd: 0.2502
+2025-08-01 00:50:27,982 | INFO |     lof: 0.0778
+2025-08-01 00:50:27,983 | INFO |     iqr: 0.2333
+2025-08-01 00:50:27,985 | INFO |     zscore: 0.1831
+2025-08-01 00:50:27,986 | INFO |     isolation_forest: 0.1921
+2025-08-01 00:50:27,987 | INFO |     rolling_mean: 0.0634
+2025-08-01 00:50:37,777 | INFO |   Metrics: MAE=30.8850, MAPE=0.08%, RMSE=47.4492, R2=0.9997
+2025-08-01 00:50:37,782 | INFO |   Anomalies: ε=0.0504
+2025-08-01 00:50:41,005 | INFO | 
+Processing client: client2
+2025-08-01 00:50:41,007 | INFO |   Using file: 10_12_2024.csv
+2025-08-01 00:50:41,009 | INFO |   Round data: train=7333, test=1834
+2025-08-01 00:50:56,124 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:52:07,417 | INFO |   Updated weights (adaptive):
+2025-08-01 00:52:07,418 | INFO |     shesd: 0.0817
+2025-08-01 00:52:07,419 | INFO |     lof: 0.3635
+2025-08-01 00:52:07,420 | INFO |     iqr: 0.0255
+2025-08-01 00:52:07,421 | INFO |     zscore: 0.0201
+2025-08-01 00:52:07,422 | INFO |     isolation_forest: 0.1195
+2025-08-01 00:52:07,423 | INFO |     rolling_mean: 0.3896
+2025-08-01 00:52:09,412 | INFO |   Metrics: MAE=348.5571, MAPE=0.80%, RMSE=350.5351, R2=-2.8566
+2025-08-01 00:52:09,413 | INFO |   Anomalies: ε=0.0642
+2025-08-01 00:52:10,545 | INFO | 
+Processing client: client3
+2025-08-01 00:52:10,546 | INFO |   Using file: 19_12_2024.csv
+2025-08-01 00:52:10,549 | INFO |   Round data: train=10432, test=2608
+2025-08-01 00:52:31,951 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:54:18,269 | INFO |   Updated weights (adaptive):
+2025-08-01 00:54:18,270 | INFO |     shesd: 0.1191
+2025-08-01 00:54:18,271 | INFO |     lof: 0.1228
+2025-08-01 00:54:18,274 | INFO |     iqr: 0.1579
+2025-08-01 00:54:18,281 | INFO |     zscore: 0.1526
+2025-08-01 00:54:18,286 | INFO |     isolation_forest: 0.2531
+2025-08-01 00:54:18,288 | INFO |     rolling_mean: 0.1945
+2025-08-01 00:54:21,838 | INFO |   Metrics: MAE=25.3525, MAPE=0.06%, RMSE=43.9515, R2=0.9869
+2025-08-01 00:54:21,839 | INFO |   Anomalies: ε=0.0886
+2025-08-01 00:54:23,250 | INFO | 
+Federated aggregation of 3 models...
+2025-08-01 00:54:23,298 | INFO | Performed federated model averaging (weighted).
+2025-08-01 00:54:28,476 | INFO | [GLOBAL EVAL] MAE=69.2507, MAPE=0.17%, RMSE=207.7088, R2=0.9963
+2025-08-01 00:54:28,488 | INFO | Intermediate results saved for round 5
+2025-08-01 00:54:28,511 | INFO | 
+==================================================
+2025-08-01 00:54:28,512 | INFO | ROUND 6/10
+2025-08-01 00:54:28,514 | INFO | ==================================================
+2025-08-01 00:54:28,516 | INFO | 
+Processing client: client1
+2025-08-01 00:54:28,520 | INFO |   Using file: 06_11_2024.csv
+2025-08-01 00:54:28,521 | INFO |   Round data: train=3998, test=1000
+2025-08-01 00:54:39,987 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:55:34,070 | INFO |   Updated weights (adaptive):
+2025-08-01 00:55:34,071 | INFO |     shesd: 0.1465
+2025-08-01 00:55:34,072 | INFO |     lof: 0.1721
+2025-08-01 00:55:34,073 | INFO |     iqr: 0.1675
+2025-08-01 00:55:34,074 | INFO |     zscore: 0.1465
+2025-08-01 00:55:34,075 | INFO |     isolation_forest: 0.1588
+2025-08-01 00:55:34,075 | INFO |     rolling_mean: 0.2085
+2025-08-01 00:55:35,129 | INFO |   Metrics: MAE=48.3104, MAPE=0.11%, RMSE=65.7541, R2=0.9646
+2025-08-01 00:55:35,130 | INFO |   Anomalies: ε=0.0750
+2025-08-01 00:55:36,148 | INFO | 
+Processing client: client2
+2025-08-01 00:55:36,150 | INFO |   Using file: 14_01_2025.csv
+2025-08-01 00:55:36,153 | INFO |   Round data: train=15785, test=3947
+2025-08-01 00:56:02,306 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:58:34,599 | INFO |   Updated weights (adaptive):
+2025-08-01 00:58:34,600 | INFO |     shesd: 0.1629
+2025-08-01 00:58:34,601 | INFO |     lof: 0.2045
+2025-08-01 00:58:34,602 | INFO |     iqr: 0.1028
+2025-08-01 00:58:34,604 | INFO |     zscore: 0.2082
+2025-08-01 00:58:34,604 | INFO |     isolation_forest: 0.1707
+2025-08-01 00:58:34,605 | INFO |     rolling_mean: 0.1510
+2025-08-01 00:58:40,194 | INFO |   Metrics: MAE=73.5715, MAPE=0.20%, RMSE=92.7938, R2=0.9988
+2025-08-01 00:58:40,195 | INFO |   Anomalies: ε=0.0501
+2025-08-01 00:58:43,356 | INFO | 
+Processing client: client3
+2025-08-01 00:58:43,358 | INFO |   Using file: 20_11_2024.csv
+2025-08-01 00:58:43,359 | INFO |   Round data: train=4354, test=1089
+2025-08-01 00:58:54,590 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 00:59:52,310 | INFO |   Updated weights (adaptive):
+2025-08-01 00:59:52,312 | INFO |     shesd: 0.0244
+2025-08-01 00:59:52,313 | INFO |     lof: 0.3297
+2025-08-01 00:59:52,314 | INFO |     iqr: 0.1353
+2025-08-01 00:59:52,315 | INFO |     zscore: 0.1017
+2025-08-01 00:59:52,315 | INFO |     isolation_forest: 0.3988
+2025-08-01 00:59:52,317 | INFO |     rolling_mean: 0.0100
+2025-08-01 00:59:53,566 | INFO |   Metrics: MAE=23.5883, MAPE=0.06%, RMSE=35.1123, R2=0.9129
+2025-08-01 00:59:53,567 | INFO |   Anomalies: ε=0.0510
+2025-08-01 00:59:54,596 | INFO | 
+Federated aggregation of 3 models...
+2025-08-01 00:59:54,640 | INFO | Performed federated model averaging (weighted).
+2025-08-01 00:59:58,983 | INFO | [GLOBAL EVAL] MAE=62.2670, MAPE=0.16%, RMSE=202.1474, R2=0.9965
+2025-08-01 00:59:59,006 | INFO | 
+==================================================
+2025-08-01 00:59:59,007 | INFO | ROUND 7/10
+2025-08-01 00:59:59,010 | INFO | ==================================================
+2025-08-01 00:59:59,011 | INFO | 
+Processing client: client1
+2025-08-01 00:59:59,015 | INFO |   Using file: 07_02_2025.csv
+2025-08-01 00:59:59,016 | INFO |   Round data: train=16943, test=4236
+2025-08-01 01:00:28,872 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 01:03:25,213 | INFO |   Updated weights (adaptive):
+2025-08-01 01:03:25,214 | INFO |     shesd: 0.1269
+2025-08-01 01:03:25,217 | INFO |     lof: 0.1871
+2025-08-01 01:03:25,218 | INFO |     iqr: 0.1760
+2025-08-01 01:03:25,219 | INFO |     zscore: 0.1831
+2025-08-01 01:03:25,220 | INFO |     isolation_forest: 0.1353
+2025-08-01 01:03:25,221 | INFO |     rolling_mean: 0.1916
+2025-08-01 01:03:31,041 | INFO |   Metrics: MAE=56.1901, MAPE=0.15%, RMSE=82.7568, R2=0.9990
+2025-08-01 01:03:31,042 | INFO |   Anomalies: ε=0.0835
+2025-08-01 01:03:34,295 | INFO | 
+Processing client: client2
+2025-08-01 01:03:34,301 | INFO |   Using file: 14_11_2024.csv
+2025-08-01 01:03:34,305 | INFO |   Round data: train=1574, test=394
+2025-08-01 01:03:40,023 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 01:04:11,045 | INFO |   Updated weights (adaptive):
+2025-08-01 01:04:11,046 | INFO |     shesd: 0.2221
+2025-08-01 01:04:11,047 | INFO |     lof: 0.1508
+2025-08-01 01:04:11,048 | INFO |     iqr: 0.1369
+2025-08-01 01:04:11,049 | INFO |     zscore: 0.0575
+2025-08-01 01:04:11,049 | INFO |     isolation_forest: 0.1673
+2025-08-01 01:04:11,050 | INFO |     rolling_mean: 0.2654
+2025-08-01 01:04:11,601 | INFO |   Metrics: MAE=23.4984, MAPE=0.06%, RMSE=36.9000, R2=0.9521
+2025-08-01 01:04:11,601 | INFO |   Anomalies: ε=0.0737
+2025-08-01 01:04:12,326 | INFO | 
+Processing client: client3
+2025-08-01 01:04:12,327 | INFO |   Using file: 22_03_2025.csv
+2025-08-01 01:04:12,329 | INFO |   Round data: train=5456, test=1364
+2025-08-01 01:04:24,412 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 01:05:25,469 | INFO |   Updated weights (adaptive):
+2025-08-01 01:05:25,471 | INFO |     shesd: 0.1581
+2025-08-01 01:05:25,471 | INFO |     lof: 0.0917
+2025-08-01 01:05:25,472 | INFO |     iqr: 0.1095
+2025-08-01 01:05:25,474 | INFO |     zscore: 0.1923
+2025-08-01 01:05:25,475 | INFO |     isolation_forest: 0.2188
+2025-08-01 01:05:25,476 | INFO |     rolling_mean: 0.2295
+2025-08-01 01:05:27,025 | INFO |   Metrics: MAE=50.5166, MAPE=0.11%, RMSE=62.1272, R2=0.8501
+2025-08-01 01:05:27,026 | INFO |   Anomalies: ε=0.0836
+2025-08-01 01:05:28,118 | INFO | 
+Federated aggregation of 3 models...
+2025-08-01 01:05:28,152 | INFO | Performed federated model averaging (weighted).
+2025-08-01 01:05:32,449 | INFO | [GLOBAL EVAL] MAE=46.1957, MAPE=0.12%, RMSE=193.9728, R2=0.9968
+2025-08-01 01:05:32,473 | INFO | 
+==================================================
+2025-08-01 01:05:32,474 | INFO | ROUND 8/10
+2025-08-01 01:05:32,477 | INFO | ==================================================
+2025-08-01 01:05:32,478 | INFO | 
+Processing client: client1
+2025-08-01 01:05:32,479 | INFO |   Using file: 09_01_2025.csv
+2025-08-01 01:05:32,480 | INFO |   Round data: train=20100, test=5026
+2025-08-01 01:06:09,394 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 01:09:18,961 | INFO |   Updated weights (adaptive):
+2025-08-01 01:09:18,963 | INFO |     shesd: 0.1267
+2025-08-01 01:09:18,964 | INFO |     lof: 0.1907
+2025-08-01 01:09:18,965 | INFO |     iqr: 0.1625
+2025-08-01 01:09:18,966 | INFO |     zscore: 0.2242
+2025-08-01 01:09:18,967 | INFO |     isolation_forest: 0.1469
+2025-08-01 01:09:18,967 | INFO |     rolling_mean: 0.1490
+2025-08-01 01:09:26,567 | INFO |   Metrics: MAE=64.0888, MAPE=0.17%, RMSE=82.3793, R2=0.9989
+2025-08-01 01:09:26,573 | INFO |   Anomalies: ε=0.0514
+2025-08-01 01:09:29,846 | INFO | 
+Processing client: client2
+2025-08-01 01:09:29,848 | INFO |   Using file: 19_11_2024.csv
+2025-08-01 01:09:29,850 | INFO |   Round data: train=7368, test=1842
+2025-08-01 01:09:45,273 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 01:10:59,155 | INFO |   Updated weights (adaptive):
+2025-08-01 01:10:59,156 | INFO |     shesd: 0.2902
+2025-08-01 01:10:59,157 | INFO |     lof: 0.1284
+2025-08-01 01:10:59,158 | INFO |     iqr: 0.0955
+2025-08-01 01:10:59,159 | INFO |     zscore: 0.0520
+2025-08-01 01:10:59,160 | INFO |     isolation_forest: 0.3834
+2025-08-01 01:10:59,162 | INFO |     rolling_mean: 0.0506
+2025-08-01 01:11:01,550 | INFO |   Metrics: MAE=10.1007, MAPE=0.02%, RMSE=18.2447, R2=0.9926
+2025-08-01 01:11:01,554 | INFO |   Anomalies: ε=0.0664
+2025-08-01 01:11:03,495 | INFO | 
+Processing client: client3
+2025-08-01 01:11:03,500 | INFO |   Using file: 28_11_2024.csv
+2025-08-01 01:11:03,505 | INFO |   Round data: train=9250, test=2313
+2025-08-01 01:11:19,813 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 01:12:51,674 | INFO |   Updated weights (adaptive):
+2025-08-01 01:12:51,675 | INFO |     shesd: 0.2123
+2025-08-01 01:12:51,676 | INFO |     lof: 0.2174
+2025-08-01 01:12:51,677 | INFO |     iqr: 0.2105
+2025-08-01 01:12:51,678 | INFO |     zscore: 0.2808
+2025-08-01 01:12:51,679 | INFO |     isolation_forest: 0.0460
+2025-08-01 01:12:51,680 | INFO |     rolling_mean: 0.0330
+2025-08-01 01:12:55,334 | INFO |   Metrics: MAE=37.6438, MAPE=0.08%, RMSE=45.6823, R2=0.9703
+2025-08-01 01:12:55,340 | INFO |   Anomalies: ε=0.0605
+2025-08-01 01:12:56,759 | INFO | 
+Federated aggregation of 3 models...
+2025-08-01 01:12:56,793 | INFO | Performed federated model averaging (weighted).
+2025-08-01 01:13:01,053 | INFO | [GLOBAL EVAL] MAE=42.9664, MAPE=0.11%, RMSE=185.8056, R2=0.9970
+2025-08-01 01:13:01,089 | INFO | 
+==================================================
+2025-08-01 01:13:01,090 | INFO | ROUND 9/10
+2025-08-01 01:13:01,091 | INFO | ==================================================
+2025-08-01 01:13:01,093 | INFO | 
+Processing client: client1
+2025-08-01 01:13:01,096 | INFO |   Using file: 03_01_2025.csv
+2025-08-01 01:13:01,099 | INFO |   Round data: train=20554, test=5139
+2025-08-01 01:13:38,469 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 01:16:32,715 | INFO |   Updated weights (adaptive):
+2025-08-01 01:16:32,717 | INFO |     shesd: 0.1801
+2025-08-01 01:16:32,718 | INFO |     lof: 0.1374
+2025-08-01 01:16:32,719 | INFO |     iqr: 0.0922
+2025-08-01 01:16:32,720 | INFO |     zscore: 0.3024
+2025-08-01 01:16:32,721 | INFO |     isolation_forest: 0.1797
+2025-08-01 01:16:32,721 | INFO |     rolling_mean: 0.1082
+2025-08-01 01:16:40,352 | INFO |   Metrics: MAE=96.8866, MAPE=0.25%, RMSE=104.0875, R2=0.9983
+2025-08-01 01:16:40,353 | INFO |   Anomalies: ε=0.0560
+2025-08-01 01:16:43,702 | INFO | 
+Processing client: client2
+2025-08-01 01:16:43,707 | INFO |   Using file: 10_12_2024.csv
+2025-08-01 01:16:43,711 | INFO |   Round data: train=7333, test=1834
+2025-08-01 01:16:59,447 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 01:18:15,256 | INFO |   Updated weights (adaptive):
+2025-08-01 01:18:15,257 | INFO |     shesd: 0.1796
+2025-08-01 01:18:15,259 | INFO |     lof: 0.1628
+2025-08-01 01:18:15,260 | INFO |     iqr: 0.1591
+2025-08-01 01:18:15,261 | INFO |     zscore: 0.1949
+2025-08-01 01:18:15,262 | INFO |     isolation_forest: 0.1023
+2025-08-01 01:18:15,263 | INFO |     rolling_mean: 0.2014
+2025-08-01 01:18:17,871 | INFO |   Metrics: MAE=25.1722, MAPE=0.06%, RMSE=35.6584, R2=0.9570
+2025-08-01 01:18:17,877 | INFO |   Anomalies: ε=0.0506
+2025-08-01 01:18:19,818 | INFO | 
+Processing client: client3
+2025-08-01 01:18:19,820 | INFO |   Using file: 19_12_2024.csv
+2025-08-01 01:18:19,822 | INFO |   Round data: train=10432, test=2608
+2025-08-01 01:18:40,219 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 01:20:21,181 | INFO |   Updated weights (adaptive):
+2025-08-01 01:20:21,183 | INFO |     shesd: 0.2054
+2025-08-01 01:20:21,184 | INFO |     lof: 0.0979
+2025-08-01 01:20:21,187 | INFO |     iqr: 0.0558
+2025-08-01 01:20:21,188 | INFO |     zscore: 0.0992
+2025-08-01 01:20:21,190 | INFO |     isolation_forest: 0.2541
+2025-08-01 01:20:21,192 | INFO |     rolling_mean: 0.2877
+2025-08-01 01:20:24,851 | INFO |   Metrics: MAE=34.6766, MAPE=0.08%, RMSE=46.1094, R2=0.9860
+2025-08-01 01:20:24,852 | INFO |   Anomalies: ε=0.0767
+2025-08-01 01:20:26,546 | INFO | 
+Federated aggregation of 3 models...
+2025-08-01 01:20:26,581 | INFO | Performed federated model averaging (weighted).
+2025-08-01 01:20:30,856 | INFO | [GLOBAL EVAL] MAE=68.6932, MAPE=0.17%, RMSE=183.1900, R2=0.9971
+2025-08-01 01:20:30,879 | INFO | 
+==================================================
+2025-08-01 01:20:30,880 | INFO | ROUND 10/10
+2025-08-01 01:20:30,883 | INFO | ==================================================
+2025-08-01 01:20:30,884 | INFO | 
+Processing client: client1
+2025-08-01 01:20:30,886 | INFO |   Using file: 06_11_2024.csv
+2025-08-01 01:20:30,888 | INFO |   Round data: train=3998, test=1000
+2025-08-01 01:20:40,608 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 01:21:30,071 | INFO |   Updated weights (adaptive):
+2025-08-01 01:21:30,072 | INFO |     shesd: 0.1190
+2025-08-01 01:21:30,077 | INFO |     lof: 0.1495
+2025-08-01 01:21:30,079 | INFO |     iqr: 0.1906
+2025-08-01 01:21:30,083 | INFO |     zscore: 0.1482
+2025-08-01 01:21:30,084 | INFO |     isolation_forest: 0.1551
+2025-08-01 01:21:30,085 | INFO |     rolling_mean: 0.2376
+2025-08-01 01:21:31,633 | INFO |   Metrics: MAE=30.5780, MAPE=0.07%, RMSE=52.1851, R2=0.9777
+2025-08-01 01:21:31,634 | INFO |   Anomalies: ε=0.0750
+2025-08-01 01:21:32,672 | INFO | 
+Processing client: client2
+2025-08-01 01:21:32,674 | INFO |   Using file: 14_01_2025.csv
+2025-08-01 01:21:32,676 | INFO |   Round data: train=15785, test=3947
+2025-08-01 01:22:03,711 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 01:24:37,456 | INFO |   Updated weights (adaptive):
+2025-08-01 01:24:37,457 | INFO |     shesd: 0.1455
+2025-08-01 01:24:37,458 | INFO |     lof: 0.0981
+2025-08-01 01:24:37,459 | INFO |     iqr: 0.2141
+2025-08-01 01:24:37,460 | INFO |     zscore: 0.2815
+2025-08-01 01:24:37,460 | INFO |     isolation_forest: 0.0820
+2025-08-01 01:24:37,461 | INFO |     rolling_mean: 0.1789
+2025-08-01 01:24:42,629 | INFO |   Metrics: MAE=42.6306, MAPE=0.11%, RMSE=61.0276, R2=0.9994
+2025-08-01 01:24:42,635 | INFO |   Anomalies: ε=0.0933
+2025-08-01 01:24:44,633 | INFO | 
+Processing client: client3
+2025-08-01 01:24:44,635 | INFO |   Using file: 20_11_2024.csv
+2025-08-01 01:24:44,638 | INFO |   Round data: train=4354, test=1089
+2025-08-01 01:24:56,083 | INFO |   Evaluating anomaly detection methods for weight update...
+2025-08-01 01:25:51,789 | INFO |   Updated weights (adaptive):
+2025-08-01 01:25:51,790 | INFO |     shesd: 0.1540
+2025-08-01 01:25:51,792 | INFO |     lof: 0.1537
+2025-08-01 01:25:51,793 | INFO |     iqr: 0.1240
+2025-08-01 01:25:51,794 | INFO |     zscore: 0.2751
+2025-08-01 01:25:51,796 | INFO |     isolation_forest: 0.2429
+2025-08-01 01:25:51,796 | INFO |     rolling_mean: 0.0503
+2025-08-01 01:25:53,049 | INFO |   Metrics: MAE=19.3225, MAPE=0.05%, RMSE=33.0131, R2=0.9230
+2025-08-01 01:25:53,050 | INFO |   Anomalies: ε=0.0542
+2025-08-01 01:25:54,256 | INFO | 
+Federated aggregation of 3 models...
+2025-08-01 01:25:54,306 | INFO | Performed federated model averaging (weighted).
+2025-08-01 01:25:59,513 | INFO | [GLOBAL EVAL] MAE=44.4162, MAPE=0.11%, RMSE=174.8663, R2=0.9974
+2025-08-01 01:25:59,524 | INFO | Intermediate results saved for round 10
+2025-08-01 01:26:00,861 | INFO | Final results saved
+2025-08-01 01:26:00,871 | INFO | Scaler information saved: {'type': 'FederatedMinMaxScaler', 'method': 'federated_minmax', 'min': 30400.0, 'max': 49958.0}
+2025-08-01 01:26:00,872 | INFO | 
+Federated learning completed. Results saved in /content/drive/MyDrive/FL/Results/weighted_voting_federated_minmax_20250801_001943

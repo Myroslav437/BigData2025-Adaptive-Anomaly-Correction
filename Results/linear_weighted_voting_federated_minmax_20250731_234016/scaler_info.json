@@ -1,0 +1,6 @@
+{
+  "type": "FederatedMinMaxScaler",
+  "method": "federated_minmax",
+  "min": 30400.0,
+  "max": 49958.0
+}
